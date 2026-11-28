@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T15:50:46+00:00",
+  "generated_at": "2026-11-28T14:45:29+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -11704,6 +11704,26 @@
       "category": "update",
       "citation": "",
       "document_number": "2026-24107"
+    },
+    {
+      "id": "05f3d859397390cf",
+      "date": "2026-11-30",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Data Reporting Requirements for Certain Event Contracts",
+      "summary": "Rule — Commodity Futures Trading Commission. The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized event contracts (the \"Final Rule\"). These revisions require certain reporting markets, futures commission merchants, clearing members, and foreign brokers to report certain event contracts pursuant to the regulations in parts 15 through 18 rather than the reporting regulations contained in certain sections of parts 38, 39, 43 and 45",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-24209"
     }
   ]
 }

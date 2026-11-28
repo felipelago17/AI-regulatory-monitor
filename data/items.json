@@ -1,5 +1,29 @@
 [
   {
+    "id": "05f3d859397390cf",
+    "type": "update",
+    "title": "Data Reporting Requirements for Certain Event Contracts",
+    "why": "Rule — Commodity Futures Trading Commission.",
+    "summary": "Rule — Commodity Futures Trading Commission. The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized event contracts (the \"Final Rule\"). These revisions require certain reporting markets, futures commission merchants, clearing members, and foreign brokers to report certain event contracts pursuant to the regulations in parts 15 through 18 rather than the reporting regulations contained in certain sections of parts 38, 39, 43 and 45",
+    "jurisdiction": "US",
+    "source": "Federal Register — covered AI model",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
+    "date": "2026-11-30",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — covered AI model",
+        "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts"
+      ]
+    ]
+  },
+  {
     "id": "f1c1a4f0da473d00",
     "type": "update",
     "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
