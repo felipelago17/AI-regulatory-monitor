@@ -1,5 +1,53 @@
 [
   {
+    "id": "b0e59f977840f0f2",
+    "type": "update",
+    "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+    "why": "Notice — Commerce Department, Industry and Security Bureau.",
+    "summary": "Notice — Commerce Department, Industry and Security Bureau. Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information and Communications Technology and Services Supply Chain Rule, the U.S. Department of Commerce's Office of Information and Communications Technology and Services (OICTS), within the Bureau of Industry and Security (BIS), issued a Final Determination regarding information and communications technology and services (ICTS) transactions involving RETN US LLC (together with all affiliates, subsidiaries, and parent companies, \"RETN\")",
+    "jurisdiction": "US",
+    "source": "BIS – Federal Register (rules & notices)",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+    "date": "2026-12-01",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "BIS – Federal Register (rules & notices)",
+        "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc"
+      ]
+    ]
+  },
+  {
+    "id": "5e0127e058413d72",
+    "type": "news",
+    "title": "Request for Information Regarding Information Technology Exams",
+    "why": "Notice — Federal Deposit Insurance Corporation.",
+    "summary": "Notice — Federal Deposit Insurance Corporation. The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant technology- related risks, more effectively consider financial institutions' management of risks associated with emerging technologies, and support the ability of institutions to experiment with emerging technologies and tools to identify and mitigate new and emerging threats",
+    "jurisdiction": "US",
+    "source": "Federal Register — covered AI model",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+    "date": "2026-12-01",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — covered AI model",
+        "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams"
+      ]
+    ]
+  },
+  {
     "id": "05f3d859397390cf",
     "type": "update",
     "title": "Data Reporting Requirements for Certain Event Contracts",
