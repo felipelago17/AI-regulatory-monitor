@@ -1,5 +1,97 @@
 [
   {
+    "id": "d0c3236219c0bfae",
+    "type": "news",
+    "title": "NIST’s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body Armor, Smartphones",
+    "why": "NIST and U.S.",
+    "summary": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wide range of similar materials.",
+    "jurisdiction": "US",
+    "source": "NIST",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger",
+    "date": "2026-12-02",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "cybersecurity"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "NIST",
+        "https://www.nist.gov/news-events/news/2026/12/nists-nanoscale-simulations-could-help-manufacturers-develop-stronger"
+      ]
+    ]
+  },
+  {
+    "id": "053524ef6bc60cc0",
+    "type": "enforce",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "why": "EU ban on AI ‘nudification' apps starts to apply Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate…",
+    "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act . It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen , Executive Vice-President for Tech Sovereignty, Security and Democracy, said: “Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.” To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices . Related topics Child safety online Trust and security Artificial intelligence",
+    "jurisdiction": "EU",
+    "source": "EU Digital Strategy",
+    "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "date": "2026-12-02",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "EU Digital Strategy",
+        "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      ]
+    ]
+  },
+  {
+    "id": "d8f58644d8321804",
+    "type": "news",
+    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+    "why": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Wed, 12/02/2026 - 02:00…",
+    "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material. These concern the two prohibitions introduced with the AI Omnibus : AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act) AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act). These new prohibitions apply from 2 December 2026 . The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems. The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures. Public consultation The Comission is seeking feedback from: providers and deployers of AI systems developers of general-purpose AI models technical experts civil society organisations organisations protecting children and victims of technology-facilitated sexual violence academia and research institutions public authorities, supervisory authorities the general public The consultation is open until 8 January 2027 22:00 (CET). Downloads Draft Addendum to the Guidelines on prohibited practices established by AI Act in relation to AI systems generating non-consensual intimate material and child sexual abuse material (PDF) Download Related topics Child safety online Trust and security Artificial intelligence Related content Policy and legislation 04 February 2025 Commission publishes the Guidelines on prohibited artificial intelligence (AI) practices, as defined by the AI Act These guidelines provide an overview of AI practices that are deemed unacceptable due to their potential risks to European values and fundamental rights.",
+    "jurisdiction": "EU",
+    "source": "EU Digital Strategy",
+    "source_url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "date": "2026-12-02",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "EU Digital Strategy",
+        "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+      ]
+    ]
+  },
+  {
+    "id": "9fb8f5d3e743a328",
+    "type": "enforce",
+    "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+    "why": "Rule — Justice Department, Drug Enforcement Administration.",
+    "summary": "Rule — Justice Department, Drug Enforcement Administration. The Ryan Haight Online Pharmacy Consumer Protection Act of 2008 (the Ryan Haight Act) generally requires an in-person medical evaluation prior to the issuance of a prescription for controlled substances but provides an exception to this in-person medical evaluation requirement where the practitioner is engaged in the \"practice of telemedicine\" within the meaning of the Ryan Haight Act. This Final Rule amends the Drug Enforcement Administration's (DEA) rules by establishing the Special Registration framework authorizing two sub-types of Special Registration: (1) the Telemedicine Prescribing Registration, authorizing qualified practitioners to prescribe schedule III-V controlled substances via telemedicine; and (2) the Advanced Telemedicine Prescribing Registration, authorizing qualified specialized practitioners (e.g., psychiatrists, hospice care physicians) to prescribe schedule II-V controlled substances via telemedicine. This Final Rule also creates heightened prescription, recordkeeping, and reporting requirements. DEA believes such changes are necessary to effectively expand patient access to controlled substance medications via telemedicine while mitigating the risks of diversion associated with such expansion",
+    "jurisdiction": "US",
+    "source": "Federal Register — covered AI model",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+    "date": "2026-12-02",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — covered AI model",
+        "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"
+      ]
+    ]
+  },
+  {
     "id": "b0e59f977840f0f2",
     "type": "update",
     "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
