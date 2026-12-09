@@ -1,5 +1,101 @@
 [
   {
+    "id": "7ac7363a03b952a3",
+    "type": "update",
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "why": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+    "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+    "jurisdiction": "US",
+    "source": "NIST",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "date": "2026-12-09",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "cybersecurity"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "NIST",
+        "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+      ]
+    ]
+  },
+  {
+    "id": "db352ec58b19d7d4",
+    "type": "update",
+    "title": "Prediction Markets; Public Interest Determinations",
+    "why": "Rule — Commodity Futures Trading Commission.",
+    "summary": "Rule — Commodity Futures Trading Commission. The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determination to enhance clarity and organization, as well as a definition of the term \"gaming\" and a rule regarding when event contracts \"involve\" an underlying activity",
+    "jurisdiction": "US",
+    "source": "Federal Register — frontier model export",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+    "date": "2026-12-09",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — frontier model export",
+        "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
+      ]
+    ]
+  },
+  {
+    "id": "956b365801f5d3c8",
+    "type": "enforce",
+    "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
+    "why": "Rule — Justice Department, Drug Enforcement Administration.",
+    "summary": "Rule — Justice Department, Drug Enforcement Administration. The Drug Enforcement Administration (DEA) is issuing this temporary order to maintain two 7-hydroxymitragynine-related substances (MGM-15 and MGM-16), including their isomers, esters, ethers, salts, and salts of isomers, esters, and ethers, whenever the existence of such isomers, esters, ethers, and salts is possible, in schedule I of the Controlled Substances Act (CSA). On August 26, 2026, DEA published a temporary order placing mitragynine pseudoindoxyl, MGM-15, and MGM-16 in schedule I of the CSA. However, on October 14, 2026, DEA published a new notice of intent relating to the control of mitragynine pseudoindoxyl above a specified threshold, in response to a letter sent by the Department of Health and Human Services dated October 8, 2026. DEA is publishing a withdrawal of the August 26, 2026 temporary order elsewhere in this issue of the Federal Register. Therefore, this new temporary scheduling order addressing only MGM-15 and MGM-16 continues to impose the regulatory controls and administrative, civil, and criminal sanctions applicable to schedule I controlled substances on persons who handle (manufacture, distribute, reverse distribute, import, export, engage in research, conduct instructional activities or chemical analysis with, or possess) or propose to handle these two 7- hydroxymitragynine-related substances",
+    "jurisdiction": "US",
+    "source": "Federal Register — frontier model export",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i",
+    "date": "2026-12-09",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — frontier model export",
+        "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i"
+      ]
+    ]
+  },
+  {
+    "id": "ff2e77324d4e313e",
+    "type": "enforce",
+    "title": "Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine Pseudoindoxyl Above a Specified Threshold in Schedule I",
+    "why": "Rule — Justice Department, Drug Enforcement Administration.",
+    "summary": "Rule — Justice Department, Drug Enforcement Administration. The Administrator of the Drug Enforcement Administration (DEA) is issuing this temporary order to schedule 7-hydroxymitragynine and mitragynine pseudoindoxyl (including their isomers, esters, ethers, salts, and salts of isomers, esters, and ethers, whenever the existence of such isomers, esters, ethers, and salts is possible) when either substance alone, or their combined amount if both are present, is above a specified threshold, in schedule I of the Controlled Substances Act. While neither DEA nor the Department of Health and Human Services (HHS) has made a finding that these substances are safe to use below the- threshold levels, DEA still bases this action on a finding that placing 7-hydroxymitragynine and/or mitragynine pseudoindoxyl above the specified threshold is necessary to avoid an imminent hazard to public safety. This order imposes the regulatory controls and administrative, civil, and criminal sanctions applicable to schedule I controlled substances on persons who handle (manufacture, distribute, reverse distribute, import, export, engage in research, conduct instructional activities or chemical analysis with, or possess) or propose to handle 7-hydroxymitragynine and/or mitragynine pseudoindoxyl above the specified threshold",
+    "jurisdiction": "US",
+    "source": "Federal Register — frontier model export",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine",
+    "date": "2026-12-09",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — frontier model export",
+        "https://www.federalregister.gov/documents/2026/12/09/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine"
+      ]
+    ]
+  },
+  {
     "id": "a2e48f0b18e48856",
     "type": "update",
     "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
