@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:37:58+00:00",
+  "generated_at": "2026-12-11T22:40:10+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12092,6 +12092,46 @@
       "category": "update",
       "citation": "",
       "document_number": "2026-25027"
+    },
+    {
+      "id": "c7563030068af6f9",
+      "date": "2026-12-11",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "summary": "Rule — Labor Department, Employment and Training Administration. The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa programs",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25225"
+    },
+    {
+      "id": "f822423402d74c50",
+      "date": "2026-12-11",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "summary": "Rule — Health and Human Services Department, Children and Families Administration. In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25172"
     }
   ]
 }
