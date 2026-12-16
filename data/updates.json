@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:55:34+00:00",
+  "generated_at": "2026-12-16T01:44:38+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12212,6 +12212,66 @@
       "category": "update",
       "citation": "",
       "document_number": "2026-25395"
+    },
+    {
+      "id": "a87e87ca117fa793",
+      "date": "2026-12-15",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+      "summary": "Notice — Commerce Department, Industry and Security Bureau. This notice announces the procedures for companies that manufacture Unmanned Aircraft Systems (UAS) and UAS components to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore in the United States manufacturing of such products. Companies that enter into such agreements are eligible for a reduction of Section 232 Tariffs for imports of their UAS and UAS components",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "notice"
+      ],
+      "category": "news",
+      "citation": "",
+      "document_number": "2026-25491"
+    },
+    {
+      "id": "86d4ee30f0b67656",
+      "date": "2026-12-15",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "summary": "Rule — Commerce Department, Industry and Security Bureau. The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25447"
+    },
+    {
+      "id": "a2aa693b209e502c",
+      "date": "2026-12-15",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
+      "summary": "Proposed Rule — Health and Human Services Department, Food and Drug Administration. The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA's scientific evaluations of information available at this time, and consultation with the Pharmacy Compounding Advisory Committee (PCAC) and the United States Pharmacopeia (USP) Convention, Incorporated, this proposed rule would add two substances to the 503A Bulks List, remove two substances, not include seventeen others, and make a technical amendment",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "proposed-rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25439"
     }
   ]
 }
