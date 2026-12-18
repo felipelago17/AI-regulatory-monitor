@@ -1,5 +1,29 @@
 [
   {
+    "id": "8686414a53c6edad",
+    "type": "news",
+    "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+    "why": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+    "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+    "jurisdiction": "US",
+    "source": "NIST",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+    "date": "2026-12-17",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "cybersecurity"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "NIST",
+        "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+      ]
+    ]
+  },
+  {
     "id": "b48415f750371084",
     "type": "enforce",
     "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
