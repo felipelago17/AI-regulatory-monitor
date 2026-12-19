@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:46:28+00:00",
+  "generated_at": "2026-12-19T11:14:21+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12340,6 +12340,62 @@
         "cybersecurity"
       ],
       "category": "news"
+    },
+    {
+      "id": "d2be5eb9ca7d5d04",
+      "date": "2026-12-18",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+      "summary": "The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the improvement of building codes.",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+      "tags": [
+        "nist",
+        "ai-standards",
+        "cybersecurity"
+      ],
+      "category": "news"
+    },
+    {
+      "id": "544cf48b4746154d",
+      "date": "2026-12-21",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "summary": "Rule — Commerce Department, Industry and Security Bureau. This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25903"
+    },
+    {
+      "id": "9cb157cb6eaa1abe",
+      "date": "2026-12-21",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "summary": "Proposed Rule — Energy Department. The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" (\"ALARA\") principle and make minor updates to these regulations to improve clarity, delete obsolete references, and make other conforming changes. DOE also is considering the merits of an increase in the public dose limit to better align with current scientific understanding, while continuing to provide reasonable assurance of adequate protection of public health and safety",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "proposed-rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-25906"
     }
   ]
 }
