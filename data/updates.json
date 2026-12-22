@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:50:26+00:00",
+  "generated_at": "2026-12-22T13:12:13+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12396,6 +12396,46 @@
       "category": "update",
       "citation": "",
       "document_number": "2026-25906"
+    },
+    {
+      "id": "24c1d31bb431d1f2",
+      "date": "2026-12-22",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "summary": "Rule — Commerce Department, Industry and Security Bureau. The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-26073"
+    },
+    {
+      "id": "8d423cf41f00524d",
+      "date": "2026-12-22",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Additions and Revisions to the Entity List",
+      "summary": "Rule — Commerce Department, Industry and Security Bureau. In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entries on the Entity List: two entries under Malaysia and one entry under Singapore",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-26009"
     }
   ]
 }
