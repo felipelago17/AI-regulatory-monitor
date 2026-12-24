@@ -1,5 +1,29 @@
 [
   {
+    "id": "b872c140f83d5292",
+    "type": "enforce",
+    "title": "Whistleblower Incentives and Protections",
+    "why": "Rule — Treasury Department, Financial Crimes Enforcement Network.",
+    "summary": "Rule — Treasury Department, Financial Crimes Enforcement Network. FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin Designation Act to voluntarily report such information in support of the U.S. government's efforts to safeguard the financial system from illicit use, promote national security, and combat money laundering, terrorist financing, proliferation financing, and related crimes. The final rule sets out the procedures for submitting information and requests for payment of an award by FinCEN, the process and criteria for FinCEN to adjudicate award applications, and certain protections afforded to applicable whistleblowers",
+    "jurisdiction": "US",
+    "source": "Federal Register — deemed export AI",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+    "date": "2026-12-23",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — deemed export AI",
+        "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+      ]
+    ]
+  },
+  {
     "id": "24c1d31bb431d1f2",
     "type": "update",
     "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",

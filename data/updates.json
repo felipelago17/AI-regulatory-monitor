@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:53:12+00:00",
+  "generated_at": "2026-12-24T12:57:36+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12436,6 +12436,26 @@
       "category": "update",
       "citation": "",
       "document_number": "2026-26009"
+    },
+    {
+      "id": "b872c140f83d5292",
+      "date": "2026-12-23",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Whistleblower Incentives and Protections",
+      "summary": "Rule — Treasury Department, Financial Crimes Enforcement Network. FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin Designation Act to voluntarily report such information in support of the U.S. government's efforts to safeguard the financial system from illicit use, promote national security, and combat money laundering, terrorist financing, proliferation financing, and related crimes. The final rule sets out the procedures for submitting information and requests for payment of an award by FinCEN, the process and criteria for FinCEN to adjudicate award applications, and certain protections afforded to applicable whistleblowers",
+      "source": "Federal Register — deemed export AI",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "tags": [
+        "federal-register",
+        "deemed-export",
+        "export-controls",
+        "national-security",
+        "rule"
+      ],
+      "category": "enforcement",
+      "citation": "",
+      "document_number": "2026-26205"
     }
   ]
 }
