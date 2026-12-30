@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:14:28+00:00",
+  "generated_at": "2026-12-30T13:25:14+00:00",
   "items": [
     {
       "id": "eu-joint-statement-refrigeration-incidents-2026-11-04",
@@ -12456,6 +12456,66 @@
       "category": "enforcement",
       "citation": "",
       "document_number": "2026-26205"
+    },
+    {
+      "id": "8c92aa4aec652d5f",
+      "date": "2026-12-29",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
+      "summary": "Notice — Commerce Department, Industry and Security Bureau. On December 16, 2025, the Bureau of Industry and Security (BIS) published in the Federal Register the notice, \"Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and their Derivatives\" with comments originally due January 6, 2027. This notification extends the deadline for written comments to January 15, 2027. This extension is being made to allow for commenters to have additional time to review the notice and to prepare their comments. Extending the public comment period will not in any way undermine the national security of the United States",
+      "source": "BIS – Federal Register (rules & notices)",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+      "tags": [
+        "bis",
+        "export-controls",
+        "entity-list",
+        "federal-register",
+        "notice"
+      ],
+      "category": "enforcement",
+      "citation": "",
+      "document_number": "2026-26454"
+    },
+    {
+      "id": "88d527e05f0df2a1",
+      "date": "2026-12-29",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "summary": "Rule — Labor Department. Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part 791 of Title 29, where its joint employer regulations were located prior to 2021. The rule establishes distinct analyses for vertical and horizontal joint employment, as well as a provision identifying certain business models and business practices that by themselves do not make joint employer status more or less likely. Additionally, this rule amends provisions in its regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that joint employer status under those laws is determined using the same analysis applicable under the FLSA, as the FMLA and MSPA both incorporate the FLSA's relevant employment definitions. The Department expects that this rule will promote more consistent enforcement, help workers better understand their rights and available remedies, reduce compliance and litigation costs, encourage beneficial business practices, and promote greater uniformity in the analysis applied by courts",
+      "source": "Federal Register — covered AI model",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+      "tags": [
+        "federal-register",
+        "frontier-models",
+        "export-controls",
+        "ai-diffusion",
+        "rule"
+      ],
+      "category": "enforcement",
+      "citation": "",
+      "document_number": "2026-26468"
+    },
+    {
+      "id": "f6b8963683a3e6b5",
+      "date": "2026-12-29",
+      "jurisdiction": "United States",
+      "topics": [],
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "summary": "Rule — Environmental Protection Agency. The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provisions adopted in January 2023 as well as in other provisions adopted in earlier rules, to support the MYs 2027 and later program for heavy-duty highway engines and vehicles. The EPA is also making nonconformance penalties (NCPs) available to manufacturers of medium heavy-duty engines (Medium HDE) and heavy heavy-duty engines (Heavy HDE) beginning in MY 2027. In addition, the EPA is amending the requirements for selective catalytic reduction (SCR) system inducements for newly manufactured diesel-fueled highway engines and vehicles (i.e., light- and medium-duty vehicles and heavy-duty engines) and nonroad engines and equipment",
+      "source": "Federal Register — deemed export AI",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+      "tags": [
+        "federal-register",
+        "deemed-export",
+        "export-controls",
+        "national-security",
+        "rule"
+      ],
+      "category": "update",
+      "citation": "",
+      "document_number": "2026-26458"
     }
   ]
 }
