@@ -1,5 +1,53 @@
 [
   {
+    "id": "a4896682ee9036c9",
+    "type": "news",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "why": "As noted in our recent Joint Statement, the U.S.",
+    "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+    "jurisdiction": "US",
+    "source": "NIST",
+    "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "date": "2026-12-30",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "cybersecurity"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "NIST",
+        "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+      ]
+    ]
+  },
+  {
+    "id": "6c006a02bccac582",
+    "type": "update",
+    "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+    "why": "Rule — Treasury Department.",
+    "summary": "Rule — Treasury Department. The Department of the Treasury (Treasury) is issuing a final rule to implement section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act by establishing broad- based principles for determining when a State-level regulatory regime is substantially similar to the Federal regulatory framework. In addition, this final rule includes a related transitional safe harbor under section 3 of the GENIUS Act to ensure that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway",
+    "jurisdiction": "US",
+    "source": "Federal Register — chip security location verification",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+    "date": "2026-12-30",
+    "risk": 50,
+    "risk_note": "",
+    "topics": [
+      "export-controls"
+    ],
+    "actions": [],
+    "links": [
+      [
+        "Read more",
+        "Federal Register — chip security location verification",
+        "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is"
+      ]
+    ]
+  },
+  {
     "id": "8c92aa4aec652d5f",
     "type": "enforce",
     "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
